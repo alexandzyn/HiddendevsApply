@@ -1,2 +1,0 @@
-# HiddendevsApply
-applying for hd
